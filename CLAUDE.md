@@ -48,3 +48,18 @@ Games are **snapshots** copied into this repo. Changes in a game's own repo neve
 
 Known game repos: `zombieorpheus/little-elsewhere`, `zombieorpheus/glyph-and-gold`, `zombieorpheus/grab-gold-go`
 (server: `grab-gold-go-server`, which needs real hosting since Pages can't run server code), `zombieorpheus/ascii-rpg-world`.
+
+## Engineering standard
+
+**Mode: PRODUCTION**
+
+This repo also follows Rennie's engineering standard for production software,
+in `docs/STANDARDS.md`. Read it before designing or changing code here.
+
+- The rules in this file come first. Where this file and the standard differ,
+  follow this file and tell Rennie about the difference.
+- This repo was started before the standard was written. The standard applies
+  to new and changed code. Bring older code up to it as it is touched, and do
+  not restructure working code only to match it unless Rennie asks.
+- Before saying work is done, report against the production readiness
+  checklist in `docs/STANDARDS.md`: passed, failed, or could not verify.
